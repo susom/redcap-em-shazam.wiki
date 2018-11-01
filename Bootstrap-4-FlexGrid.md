@@ -154,3 +154,6 @@ $(document).ready(function(){
     }, 500);
 });
 ```
+
+Example Image:
+![Example Output:](https://drive.google.com/file/d/1e0QusIHxAX2sqXr3rUQEARsqVNitMLBr/view)
