@@ -156,4 +156,4 @@ $(document).ready(function(){
 ```
 
 Example Image:
-![Example Output:](https://drive.google.com/file/d/1e0QusIHxAX2sqXr3rUQEARsqVNitMLBr/view)
+[Example Output](https://drive.google.com/file/d/1e0QusIHxAX2sqXr3rUQEARsqVNitMLBr/view?usp=sharing)
